@@ -15,11 +15,13 @@ Tenho 21 anos e estou cursando **Tecnologia em Análise e Desenvolvimento de Sis
 
 ### 🚀 Sobre mim
 
+### 🚀 Sobre mim
+
 - 🎓 Cursando TADS na Uninove (conclusão prevista: 1º semestre de 2028)
-- 💼 Experiência prévia com vendas (Shopee, Shein) e operação em ponto de coleta
-- 📊 Já trabalhei com **Bling** e comandos básicos de banco de dados
-- 🧠 Aprendendo **linguagem C**, com prática em orientação a objetos e banco de dados 
-- 📈 Estudando tráfego pago e vendas como afiliado (interesse paralelo)
+- 💼 Experiência com vendas (Shopee, Shein) e operação de ponto de coleta
+- 📊 Uso o **Bling** e tenho conhecimentos básicos de banco de dados
+- 🧠 Estudando **C**, **C#** (ASP.NET MVC) e **MySQL**
+- 📚 Aprendendo agora: **Git/GitHub**, **Java** e **Kotlin**
 
 ---
 
